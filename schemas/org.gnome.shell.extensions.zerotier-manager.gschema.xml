@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.zerotier-manager" path="/org/gnome/shell/extensions/zerotier-manager/">
+    <key name="poll-interval" type="i">
+      <default>3</default>
+      <range min="1" max="30"/>
+      <summary>Seconds between ZeroTier service status refreshes</summary>
+    </key>
+    <key name="show-panel-rate" type="b">
+      <default>false</default>
+      <summary>Show the current transfer rate next to the panel icon</summary>
+    </key>
+    <key name="show-quick-toggle" type="b">
+      <default>true</default>
+      <summary>Show the full-tunnel toggle in Quick Settings</summary>
+    </key>
+    <key name="show-notifications" type="b">
+      <default>true</default>
+      <summary>Notify when traffic routing changes or an action fails</summary>
+    </key>
+    <key name="central-url" type="s">
+      <default>'https://my.zerotier.com'</default>
+      <summary>URL opened by the ZeroTier Central menu item</summary>
+    </key>
+    <key name="known-networks" type="s">
+      <default>'{}'</default>
+      <summary>Remembered networks and their saved options (JSON)</summary>
+    </key>
+    <key name="last-tunnel-network" type="s">
+      <default>''</default>
+      <summary>Network last used to route all traffic</summary>
+    </key>
+    <key name="toggle-full-tunnel" type="as">
+      <default><![CDATA[['<Super><Alt>z']]]></default>
+      <summary>Keyboard shortcut that toggles routing all traffic over ZeroTier</summary>
+    </key>
+  </schema>
+</schemalist>

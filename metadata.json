@@ -1,0 +1,13 @@
+{
+  "uuid": "zerotier-manager@gnome-extension.local",
+  "name": "ZeroTier Manager",
+  "description": "Manage ZeroTier networks from the panel: connect and suspend networks, change per-network options, route all traffic through a network, and watch usage graphs.",
+  "shell-version": [
+    "48",
+    "49",
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.zerotier-manager",
+  "version-name": "1.0",
+  "url": "https://github.com/KeithIMyers/gnome-shell-zerotier-manager-extension"
+}

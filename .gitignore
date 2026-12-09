@@ -1,0 +1,16 @@
+# Build output
+build/
+dist/
+*.zip
+schemas/gschemas.compiled
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Tooling
+node_modules/
+.claude/
